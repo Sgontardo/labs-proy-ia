@@ -18,3 +18,6 @@ __pycache__/
 # Operating System files
 .DS_Store
 Thumbs.db
+
+# Project 1 - downloaded datasets (too large to version)
+Proyecto 1/data/
