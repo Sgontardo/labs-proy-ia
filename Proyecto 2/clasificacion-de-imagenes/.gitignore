@@ -1,0 +1,8 @@
+.venv/
+data/
+pesos_backup/
+entrega/
+*.zip
+imagenes_ejemplo/**/resultados_inferencia.csv
+__pycache__/
+*.pyc
